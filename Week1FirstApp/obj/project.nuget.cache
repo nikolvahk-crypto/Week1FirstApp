@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "eF9JIvpbChI7J5xoOrPpFxuFJqBmym6+jWHEL1hgJokHO0w+z5+nH5D+WIfZmniPJR6U2rfnmsUk1/2m0swDkg==",
+  "success": true,
+  "projectFilePath": "/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/Week1FirstApp.csproj",
+  "expectedPackageFiles": [
+    "/Users/dimastre/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/dimastre/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.31/microsoft.netcore.app.host.osx-arm64.6.0.31.nupkg.sha512",
+    "/Users/dimastre/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}

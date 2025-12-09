@@ -1,0 +1,15 @@
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/bin/Debug/net6.0/Week1FirstApp
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/bin/Debug/net6.0/Week1FirstApp.deps.json
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/bin/Debug/net6.0/Week1FirstApp.runtimeconfig.json
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/bin/Debug/net6.0/Week1FirstApp.dll
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/bin/Debug/net6.0/Week1FirstApp.pdb
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/obj/Debug/net6.0/Week1FirstApp.csproj.AssemblyReference.cache
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/obj/Debug/net6.0/Week1FirstApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/obj/Debug/net6.0/Week1FirstApp.AssemblyInfoInputs.cache
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/obj/Debug/net6.0/Week1FirstApp.AssemblyInfo.cs
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/obj/Debug/net6.0/Week1FirstApp.csproj.CoreCompileInputs.cache
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/obj/Debug/net6.0/Week1FirstApp.dll
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/obj/Debug/net6.0/refint/Week1FirstApp.dll
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/obj/Debug/net6.0/Week1FirstApp.pdb
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/obj/Debug/net6.0/Week1FirstApp.genruntimeconfig.cache
+/Users/dimastre/Desktop/Nicole/Introduction to Programming (RKE132) Fall 2025/WEEK1/Week1FirstApp/Week1FirstApp/obj/Debug/net6.0/ref/Week1FirstApp.dll
